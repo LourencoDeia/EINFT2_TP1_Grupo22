@@ -1,0 +1,7 @@
+Curso: Engenharia Informática;
+Turma: T2;
+Grupo:22;
+Integrantes do grupo:
+1-Lourenço Deia-20250542;
+2-Daniel Malungo-20250788;
+3-Danivaldo Chiteia-20250819;
